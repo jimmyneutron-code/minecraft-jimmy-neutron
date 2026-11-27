@@ -1,0 +1,14 @@
+
+/* Panel de servidores gratuitos Jimmy Neutron */
+.server-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:22px 0}
+.server-card,.free-plan,.server-steps{background:#191426;border:1px solid #493763;border-radius:16px;padding:22px}
+.server-icon{font-size:28px}
+.server-card h3,.free-plan h3,.server-steps h3{margin:10px 0}
+.plan-heading{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.free-label{display:inline-block;background:#244b38;color:#a8f0c4;padding:6px 10px;border-radius:20px;font-size:12px;font-weight:800;letter-spacing:1px}
+.free-price{font-size:30px;color:#a8f0c4}
+.free-plan ul,.server-steps ol{padding-left:22px;color:#d4cbe0;line-height:1.9}
+.free-plan .btn{margin-top:8px}
+.fine-print{font-size:13px;color:#a99db8;line-height:1.6}
+.server-steps{margin-top:18px}
+@media(max-width:600px){.plan-heading{align-items:flex-start}.free-plan,.server-steps{padding:17px}}

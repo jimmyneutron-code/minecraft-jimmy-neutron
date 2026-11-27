@@ -1,1 +1,66 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Minecraft Jimmy Neutron</title><link rel="stylesheet" href="styles.css"></head><body><header><a href="#">🟣 Minecraft <b>Jimmy Neutron</b></a><nav><a href="#biblioteca">Biblioteca</a><a href="#servidores">Servidores</a><a href="#vip">VIP</a></nav></header><main><section class="hero"><small>TU CENTRO DE MINECRAFT</small><h1>¡Lleva tu mundo<br><span>al siguiente nivel!</span></h1><p>Recursos para Minecraft Bedrock y Java en un solo lugar.</p><a class="btn" href="#biblioteca">Explorar biblioteca</a></section><section id="biblioteca"><small>DESCUBRE Y DESCARGA</small><h2>Biblioteca de mods</h2><div class="filters"><input id="search" placeholder="Buscar..."><select id="edition"><option value="all">Todas las ediciones</option><option>Bedrock</option><option>Java</option></select><select id="kind"><option value="all">Todos los tipos</option><option>Addon</option><option>Datapack</option><option>Mod</option><option>Resource Pack</option></select></div><div id="mods">Cargando...</div><p id="status"></p></section><section id="servidores"><small>JUEGA CON AMIGOS</small><h2>Servidores</h2><p>Java y Bedrock: alojamiento pendiente de conectar. Vercel aloja la web, no los servidores Minecraft.</p></section><section id="vip"><small>APOYA EL PROYECTO</small><h2>Zona VIP</h2><p>Las membresías y permisos reales requieren backend y base de datos seguros.</p></section><section><small>ADMINISTRACIÓN</small><h2>Publicar recursos para todos</h2><p>Sube el archivo a <code>mods/</code> y añade su ficha a <code>catalog.json</code>. Al guardar en GitHub, Vercel actualiza el catálogo público.</p></section></main><footer>© 2026 Minecraft Jimmy Neutron · No afiliado a Mojang ni Microsoft.</footer><script src="app.js"></script></body></html>
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Minecraft Jimmy Neutron</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <a href="#">🟣 Minecraft <b>Jimmy Neutron</b></a>
+  <nav><a href="#biblioteca">Biblioteca</a><a href="#servidores">Servidores</a><a href="#vip">VIP</a></nav>
+</header>
+<main>
+<section class="hero">
+  <small>TU CENTRO DE MINECRAFT</small>
+  <h1>¡Lleva tu mundo<br><span>al siguiente nivel!</span></h1>
+  <p>Recursos para Minecraft Bedrock y Java en un solo lugar.</p>
+  <a class="btn" href="#biblioteca">Explorar biblioteca</a>
+</section>
+<section id="biblioteca">
+  <small>DESCUBRE Y DESCARGA</small><h2>Biblioteca de mods</h2>
+  <div class="filters">
+    <input id="search" placeholder="Buscar...">
+    <select id="edition"><option value="all">Todas las ediciones</option><option>Bedrock</option><option>Java</option></select>
+    <select id="kind"><option value="all">Todos los tipos</option><option>Addon</option><option>Datapack</option><option>Mod</option><option>Resource Pack</option></select>
+  </div>
+  <div id="mods">Cargando...</div><p id="status"></p>
+</section>
+<section id="servidores" class="servers">
+  <small>JUEGA CON AMIGOS</small><h2>Servidores Jimmy Neutron</h2>
+  <p>Empieza gratis con un servidor de Minecraft y comparte la dirección con tus amigos.</p>
+  <div class="server-grid">
+    <article class="server-card"><span class="server-icon">☕</span><h3>Java Edition</h3><p>Para Minecraft Java en computadora. Puedes elegir software compatible con mods, como Fabric o Forge, según lo que ofrezca el proveedor.</p></article>
+    <article class="server-card"><span class="server-icon">📱</span><h3>Bedrock Edition</h3><p>Para móviles, consolas y Windows. Revisa la dirección y el puerto que te entregue el proveedor al crear el servidor.</p></article>
+  </div>
+  <div class="free-plan">
+    <div class="plan-heading"><div><span class="free-label">PLAN GRATUITO</span><h3>Servidor gratis para empezar</h3></div><strong class="free-price">$0</strong></div>
+    <ul>
+      <li>2 GB de memoria y hasta 2 núcleos de CPU</li>
+      <li>Hasta 15 GB de almacenamiento</li>
+      <li>Se duerme tras 15 minutos sin jugadores y despierta cuando alguien entra desde Minecraft</li>
+      <li>Java o Bedrock; el juego cruzado puede configurarse mediante Geyser en un servidor Java compatible</li>
+      <li>Sin tarjeta bancaria en el plan gratuito</li>
+    </ul>
+    <a class="btn" href="https://jumphosting.cloud/es" target="_blank" rel="noopener noreferrer">Crear mi servidor gratuito ↗</a>
+    <p class="fine-print">El servidor se crea y administra en Jump Hosting, un servicio externo. Si eres menor de 18 años, un padre, madre o tutor debe revisar y aceptar sus condiciones contigo. Este botón no crea una cuenta ni un servidor automáticamente.</p>
+  </div>
+  <div class="server-steps">
+    <h3>Cómo conectarlo a tus amigos</h3>
+    <ol>
+      <li>Pulsa «Crear mi servidor gratuito» y sigue los pasos del proveedor.</li>
+      <li>Elige Java o Bedrock y configura tu servidor.</li>
+      <li>Copia la dirección y, si juegas Bedrock, también el puerto.</li>
+      <li>Comparte esos datos con tus amigos para que entren desde Minecraft.</li>
+    </ol>
+    <p class="fine-print">El plan gratuito despierta al recibir una conexión desde Minecraft; no incluye API para que esta web lo encienda o apague a distancia. La administración y los datos del servidor permanecen en el proveedor.</p>
+  </div>
+</section>
+<section id="vip"><small>APOYA EL PROYECTO</small><h2>Zona VIP</h2><p>Las membresías y permisos reales requieren backend y base de datos seguros.</p></section>
+<section><small>ADMINISTRACIÓN</small><h2>Publicar recursos para todos</h2><p>Sube el archivo a <code>mods/</code> y añade su ficha a <code>catalog.json</code>. Al guardar en GitHub, Vercel actualiza el catálogo público.</p></section>
+</main>
+<footer>© 2026 Minecraft Jimmy Neutron · No afiliado a Mojang ni Microsoft.</footer>
+<script src="app.js"></script>
+</body>
+</html>
