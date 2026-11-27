@@ -1,0 +1,18 @@
+[
+  {
+    "id": "ejemplo-bedrock",
+    "name": "Ejemplo de ficha Bedrock",
+    "edition": "Bedrock",
+    "kind": "Addon",
+    "description": "Ficha de demostración. Sustitúyela por un addon real autorizado.",
+    "file": ""
+  },
+  {
+    "id": "ejemplo-java",
+    "name": "Ejemplo de ficha Java",
+    "edition": "Java",
+    "kind": "Datapack",
+    "description": "Ficha de demostración. Sustitúyela por un datapack real autorizado.",
+    "file": ""
+  }
+]

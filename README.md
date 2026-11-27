@@ -1,18 +1,18 @@
 # Minecraft Jimmy Neutron
 
-Sitio web estático inicial para desplegar en Vercel.
+Versión web estática con catálogo compartido mediante `catalog.json`.
 
-## Publicar en Vercel
-1. Sube el contenido de esta carpeta a la raíz del repositorio `minecraft-jimmy-neutron` en GitHub.
-2. En Vercel importa ese repositorio.
-3. Framework Preset: **Other**.
-4. Root Directory: `./`.
-5. Build Command: dejar vacío.
-6. Output Directory: dejar vacío.
-7. Install Command: dejar vacío.
-8. Pulsa Deploy.
+## Vercel
+Framework: Other. Root Directory: `./`. Build, Output e Install Command vacíos.
 
-## Importante
-Esta versión es una interfaz inicial estática. La opción de añadir archivo funciona solo en el navegador local y no publica los archivos a otros usuarios. El panel de servidores, cuentas, VIP, anuncios y permisos requiere un backend, base de datos, almacenamiento de archivos y un proveedor de hosting de Minecraft. Vercel aloja la web, no mantiene servidores Minecraft encendidos.
+## Publicar un mod para todos
+1. Sube el archivo a `mods/`.
+2. Añade una entrada en `catalog.json` con `id`, `name`, `edition` (Java o Bedrock), `kind`, `description` y `file` (por ejemplo `./mods/mi-addon.mcaddon`).
+3. Haz commit en GitHub; Vercel redeplegará y todos podrán descargarlo.
 
-Los recursos mostrados como ejemplos son tarjetas demostrativas, no archivos descargables. No está afiliado a Mojang ni Microsoft.
+Publica solo archivos que tengas permiso de distribuir y especifica las versiones compatibles.
+
+## Pendiente de servicios externos
+No incluye aún cuentas reales, roles VIP/dueño, pagos, anuncios, subida desde panel ni alojamiento de servidores. Eso requiere backend seguro, base de datos, almacenamiento y proveedor de hosting Minecraft. Vercel aloja la web, no servidores Minecraft.
+
+No afiliado a Mojang ni Microsoft.
